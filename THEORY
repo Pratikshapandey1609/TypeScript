@@ -1,0 +1,26 @@
+// BASIC TYPES 
+// primitives and refrence 
+
+import { strict } from "assert"
+
+// let a = 89;
+// a =  " priya ";
+
+// ----> Type Inference 
+// type infrence is the process where you are not specify what the type is 
+// but variable actually detect it by herdelf 
+
+// ----> Type Annotation 
+// let a : number | boolean | string
+
+
+// // Interface && Type Aliases 
+
+// interface User {
+//     name : String,
+//     email:String,
+//     password : String
+// }
+// function getDataOfUser(obj: User) {
+
+// }
